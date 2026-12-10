@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andreeairene005.github.io/concesionario-deluxe/sitemap.xml
